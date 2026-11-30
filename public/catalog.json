@@ -83,7 +83,7 @@
     {
       "id": "bigcity",
       "name": "Big City",
-      "version": "1",
+      "version": "5",
       "developer": "ts_dv",
       "description": "Pre venda",
       "tags": [
@@ -91,10 +91,10 @@
       ],
       "capsule_url": "capsules/bigcity.png",
       "download_url": "",
-      "sha256": "6775e777b3050a355998d46aa381bc50d99a2823bc05ecf0e375c31d5a8de35e",
-      "size_mb": 1,
+      "sha256": "76cafdb2c172a17a92ee083df5ccd3d6892a335ef59765c689b9ecc72a0c8b03",
+      "size_mb": 25,
       "launch": "BigCity/Jogar.bat",
-      "changelog": "",
+      "changelog": "Primeira missao",
       "protegido": true,
       "preco": 6,
       "videos": [
