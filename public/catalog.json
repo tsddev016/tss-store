@@ -96,7 +96,7 @@
       "launch": "BigCity/Jogar.bat",
       "changelog": "Primeira missao",
       "protegido": true,
-      "preco": 6,
+      "preco": 1,
       "videos": [
         "https://tss-store.vercel.app/media/bigcity/video-mwnihv06-1.mp4"
       ],
@@ -106,9 +106,7 @@
         "https://tss-store.vercel.app/media/bigcity/foto-mwnihv06-2.png",
         "https://tss-store.vercel.app/media/bigcity/foto-mwnihv06-3.png"
       ],
-      "requisitos": "",
-      "prevenda": true,
-      "lancamento": "2026-11-28T00:00"
+      "requisitos": ""
     }
   ]
 }
