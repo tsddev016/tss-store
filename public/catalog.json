@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "hub": {
     "version": "2.0",
     "download_url": "https://www.mediafire.com/file/3k68gxkvie9o4sx/TSS_Hub.zip/file"
@@ -107,6 +107,26 @@
         "https://tss-store.vercel.app/media/bigcity/foto-mwnihv06-3.png"
       ],
       "requisitos": ""
+    },
+    {
+      "id": "o_quarto",
+      "name": "O Quarto",
+      "version": "0.3",
+      "developer": "TS_KKJJ",
+      "description": "Você acorda numa casa que não reconhece. Um alerta do governo avisa: uma coisa invadiu a Terra, copia vozes e usa rostos de pessoas e animais que você conhece.\n\nDurante 7 dias, decida quem abre a porta.\n\nMANHÃ: prepare a casa e procure cartuchos.\nTARDE: confira quem está dentro. Um deles pode não ser humano.\nNOITE: as visitas batem. Olhe pelo olho mágico, observe pupilas, mãos e membros... e só atire se tiver certeza.\n\nPC: WASD + mouse + E. Celular: arraste para andar e olhar.",
+      "tags": [
+        "TERROR",
+        "SOBREVIVÊNCIA"
+      ],
+      "capsule_url": "capsules/o_quarto.png",
+      "download_url": "https://tss-store.vercel.app/api/baixar-gratis?jogo=o_quarto",
+      "sha256": "621b1dc6137f6a158c515344014574bc55aa8fe796a8a77557f970c8d7f06404",
+      "size_mb": 1,
+      "launch": "O_Quarto/rodar.bat",
+      "changelog": "v0.3: dia em 3 períodos (manhã, tarde e noite), casa completa, gráficos e ambiente de medo melhorados.",
+      "protegido": false,
+      "preco": 0,
+      "requisitos": "Navegador com WebGL (Chrome ou Edge). Precisa de internet na primeira vez."
     }
   ]
 }
