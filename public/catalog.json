@@ -126,7 +126,20 @@
       "changelog": "v0.3: dia em 3 períodos (manhã, tarde e noite), casa completa, gráficos e ambiente de medo melhorados.",
       "protegido": false,
       "preco": 0,
-      "requisitos": "Navegador com WebGL (Chrome ou Edge). Precisa de internet na primeira vez."
+      "requisitos": "Navegador com WebGL (Chrome ou Edge). Precisa de internet na primeira vez.",
+      "videos": [
+        "https://tss-store.vercel.app/media/o_quarto/video-mx5cx7k6-1.mp4"
+      ],
+      "video_url": "https://tss-store.vercel.app/media/o_quarto/video-mx5cx7k6-1.mp4",
+      "screenshots": [
+        "https://tss-store.vercel.app/media/o_quarto/foto-mx5cx7k6-1.jpg",
+        "https://tss-store.vercel.app/media/o_quarto/foto-mx5cx7k6-2.jpg",
+        "https://tss-store.vercel.app/media/o_quarto/foto-mx5cx7k6-3.jpg",
+        "https://tss-store.vercel.app/media/o_quarto/foto-mx5cx7k6-4.jpg",
+        "https://tss-store.vercel.app/media/o_quarto/foto-mx5cx7k6-5.jpg",
+        "https://tss-store.vercel.app/media/o_quarto/foto-mx5cx7k6-6.jpg",
+        "https://tss-store.vercel.app/media/o_quarto/foto-mx5cx7k6-7.jpg"
+      ]
     }
   ]
 }
