@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "hub": {
     "version": "2.0",
     "download_url": "https://www.mediafire.com/file/3k68gxkvie9o4sx/TSS_Hub.zip/file"
@@ -111,7 +111,7 @@
     {
       "id": "o_quarto",
       "name": "O Quarto",
-      "version": "0.3.1",
+      "version": "0.4",
       "developer": "TS_KKJJ",
       "description": "Você acorda numa casa que não reconhece. Um alerta do governo avisa: uma coisa invadiu a Terra, copia vozes e usa rostos de pessoas e animais que você conhece.\n\nDurante 7 dias, decida quem abre a porta.\n\nMANHÃ: prepare a casa e procure cartuchos.\nTARDE: confira quem está dentro. Um deles pode não ser humano.\nNOITE: as visitas batem. Olhe pelo olho mágico, observe pupilas, mãos e membros... e só atire se tiver certeza.\n\nPC: WASD + mouse + E. Celular: arraste para andar e olhar.",
       "tags": [
@@ -120,10 +120,10 @@
       ],
       "capsule_url": "capsules/o_quarto.png",
       "download_url": "https://tss-store.vercel.app/api/baixar-gratis?jogo=o_quarto",
-      "sha256": "286109c9d1cd669d995f21f5541a55d689d198ae54c0f50ef72c3cd68290c65d",
+      "sha256": "707f8ee43abf0af79d0c39ad000c32fb3e6b052ba27046a4551ddc71ef2ccfb5",
       "size_mb": 1,
       "launch": "O_Quarto/rodar.bat",
-      "changelog": "v0.3.1: corrige o jogador preso na cama ao acordar a partir do dia 2.\nv0.3: dia em 3 períodos (manhã, tarde e noite), casa completa, gráficos e ambiente de medo melhorados.",
+      "changelog": "v0.4: texturas novas (piso, parede, pele, roupa e rosto no olho mágico), banheiro e quarto de hóspedes, abrigados sentados ou em pé em lugares variados da casa e correção do jogador preso na cama a partir do dia 2.\nv0.3.1: corrige o jogador preso na cama ao acordar a partir do dia 2.\nv0.3: dia em 3 períodos (manhã, tarde e noite), casa completa, gráficos e ambiente de medo melhorados.",
       "protegido": false,
       "preco": 0,
       "requisitos": "Navegador com WebGL (Chrome ou Edge). Precisa de internet na primeira vez.",
