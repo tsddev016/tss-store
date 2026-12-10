@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-08",
   "hub": {
     "version": "2.0",
     "download_url": "https://www.mediafire.com/file/3k68gxkvie9o4sx/TSS_Hub.zip/file"
@@ -140,6 +140,26 @@
         "https://tss-store.vercel.app/media/o_quarto/foto-mx5cx7k6-6.jpg",
         "https://tss-store.vercel.app/media/o_quarto/foto-mx5cx7k6-7.jpg"
       ]
+    },
+    {
+      "id": "fio_da_lamina",
+      "name": "Fio da Lâmina",
+      "version": "1.0",
+      "developer": "TS_KKJJ",
+      "description": "Um samurai, uma katana e um campeonato inteiro pela frente.\n\nDuelos de um contra um em 3D: vença as eliminatórias, as quartas de final, a semifinal e a grande final, e suba de nível a cada vitória.\n\nCORTES: médio (saque reto), alto (de cima) e baixo (de baixo para cima, lança o rival no ar). Também tem CHUTE, RASTEIRA e BOMBA. Encadeie golpes para fazer combos e, no 5º golpe, veja a FINALIZAÇÃO em câmera lenta com raio-X.\n\nCorrendo, aperte chute para fazer um SLIDE: ele desvia das flechas e derruba o rival. Rivais com escudo só caem com chute, rasteira ou bomba.\n\nPC: A/D andar, Espaço pular, Shift correr, mouse esquerdo e direito, Q, E, F, C e R para os golpes (tudo editável, e a katana também). Celular: analógico e botões na tela (dá para mover os botões).\n\nJogar online no navegador: https://tss-store.vercel.app/jogar/fio_da_lamina/",
+      "tags": [
+        "AÇÃO",
+        "LUTA"
+      ],
+      "capsule_url": "capsules/fio_da_lamina.png",
+      "download_url": "https://tss-store.vercel.app/api/baixar-gratis?jogo=fio_da_lamina",
+      "sha256": "5805ce4a2d11f18487dcfae7d9a87e02dc2e1ad4547dfae9e99e43c2af9b03a7",
+      "size_mb": 1,
+      "launch": "Fio_da_Lamina/rodar.bat",
+      "changelog": "v1.0: primeira versão. Campeonato de duelos 1x1 (eliminatórias até a grande final), cortes alto, médio e baixo, chute, rasteira, slide, bomba, combos com finalização em câmera lenta, katana personalizável e teclas e botões editáveis.",
+      "protegido": false,
+      "preco": 0,
+      "requisitos": "Navegador com WebGL (Chrome ou Edge). Precisa de internet na primeira vez."
     }
   ]
 }
